@@ -1,22 +1,34 @@
 "use client";
 
 import Link from "next/link";
-import { Suspense, useEffect, useState } from "react";
+import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { formations } from "../formations/data";
 
-function ReservationForm() {
-  const searchParams = useSearchParams();
-  const selectedFormationFromUrl = searchParams.get("formation");
+function formatReservationDate(date: string) {
+  if (!date) {
+    return "Date à choisir";
+  }
 
+  return new Date(`${date}T00:00:00`).toLocaleDateString("fr-FR");
+}
+
+function ReservationForm({
+  selectedFormationFromUrl,
+}: {
+  selectedFormationFromUrl: string | null;
+}) {
   const [formData, setFormData] = useState({
     nom: "",
     prenom: "",
     email: "",
     telephone: "",
-    formation: selectedFormationFromUrl || formations[0]?.slug || "",
+    formation:
+      formations.find((formation) => formation.slug === selectedFormationFromUrl)?.slug ||
+      formations[0]?.slug ||
+      "",
     modalite: "Présentiel",
-    session: "",
+    dateFormation: "",
     participants: "1",
     message: "",
   });
@@ -27,38 +39,10 @@ function ReservationForm() {
     formations.find((formation) => formation.slug === formData.formation) ||
     formations[0];
 
-  useEffect(() => {
-    const nextFormation =
-      formations.find((formation) => formation.slug === selectedFormationFromUrl) ||
-      formations[0];
-
-    if (nextFormation) {
-      setFormData((prev) => ({
-        ...prev,
-        formation: nextFormation.slug,
-        session: nextFormation.sessions[0]?.slug || "",
-      }));
-    }
-  }, [selectedFormationFromUrl]);
-
-  const selectedSession = selectedFormation?.sessions.find(
-    (session) => session.slug === formData.session,
-  );
-
   const handleChange = (
     event: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>,
   ) => {
     const { name, value } = event.target;
-
-    if (name === "formation") {
-      const nextFormation = formations.find((formation) => formation.slug === value);
-      setFormData((prev) => ({
-        ...prev,
-        formation: value,
-        session: nextFormation?.sessions[0]?.slug || "",
-      }));
-      return;
-    }
 
     setFormData((prev) => ({
       ...prev,
@@ -85,10 +69,11 @@ function ReservationForm() {
             formation: selectedFormation?.title ?? formData.formation,
             prix: selectedFormation?.price ?? "",
             modalite: formData.modalite,
-            session: selectedSession?.label ?? "",
-            dateSession: selectedSession?.dates ?? "",
-            dateDebut: selectedSession?.startDate ?? "",
-            dateFin: selectedSession?.endDate ?? "",
+            session: formatReservationDate(formData.dateFormation),
+            dateFormation: formData.dateFormation,
+            dateSession: formData.dateFormation,
+            dateDebut: formData.dateFormation,
+            dateFin: formData.dateFormation,
             participants: formData.participants,
             message: formData.message,
           }),
@@ -106,6 +91,7 @@ function ReservationForm() {
         prenom: "",
         email: "",
         telephone: "",
+        dateFormation: "",
         participants: "1",
         message: "",
       }));
@@ -136,7 +122,7 @@ function ReservationForm() {
           <div className="panel-meta">
             <span>{selectedFormation?.duration ?? "3 jours"}</span>
             <span>{selectedFormation?.price ?? "990 DT"}</span>
-            <span>{selectedSession?.dates ?? "Dates à venir"}</span>
+            <span>{formatReservationDate(formData.dateFormation)}</span>
           </div>
 
           <p className="panel-summary">{selectedFormation?.summary}</p>
@@ -260,26 +246,15 @@ function ReservationForm() {
               </div>
 
               <div className="field">
-                <label htmlFor="session">Session</label>
-                {selectedFormation && selectedFormation.sessions.length > 0 ? (
-                  <select
-                    id="session"
-                    name="session"
-                    value={formData.session}
-                    onChange={handleChange}
-                    required
-                  >
-                    {selectedFormation.sessions.map((session) => (
-                      <option key={session.slug} value={session.slug}>
-                        {session.label} ({session.dates})
-                      </option>
-                    ))}
-                  </select>
-                ) : (
-                  <select id="session" name="session" disabled value="">
-                    <option value="">Dates à venir — contactez-nous</option>
-                  </select>
-                )}
+                <label htmlFor="dateFormation">Date souhaitée</label>
+                <input
+                  id="dateFormation"
+                  name="dateFormation"
+                  type="date"
+                  value={formData.dateFormation}
+                  onChange={handleChange}
+                  required
+                />
               </div>
 
               <div className="field">
@@ -331,6 +306,18 @@ function ReservationForm() {
   );
 }
 
+function ReservationPageContent() {
+  const searchParams = useSearchParams();
+  const selectedFormationFromUrl = searchParams.get("formation");
+
+  return (
+    <ReservationForm
+      key={selectedFormationFromUrl ?? ""}
+      selectedFormationFromUrl={selectedFormationFromUrl}
+    />
+  );
+}
+
 export default function ReservationPage() {
   return (
     <Suspense
@@ -345,7 +332,7 @@ export default function ReservationPage() {
         </main>
       }
     >
-      <ReservationForm />
+      <ReservationPageContent />
     </Suspense>
   );
 }

@@ -5,18 +5,18 @@ import { useState } from "react";
 const contactLinks = [
   {
     label: "WhatsApp",
-    value: "+216 23 163 109",
-    href: "https://wa.me/21623163109",
+    value: "+216 20 146 674",
+    href: "https://wa.me/20146674",
   },
   {
     label: "Instagram",
     value: "@essentielle_formation_bienetre",
-    href: "nstagram.com/essentielle_formation_tunisie",
+    href: "https://www.instagram.com/essentielle_formation_tunisie",
   },
   {
     label: "Facebook",
     value: "Essenti'Elle Formation & Bien-être",
-    href: "facebook.com/share/1CawiPkpfQ",
+    href: "https://www.facebook.com/profile.php?id=61596536648258",
   },
 ];
 
@@ -41,7 +41,7 @@ export default function ContactPage() {
     setStatus("loading");
 
     try {
-      const res = await fetch("https://nawres1-n8n.hf.space/webhook/form-submit", {
+      const res = await fetch("https://nawres1-n8n.hf.space/webhook/Contactez-nous", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),
