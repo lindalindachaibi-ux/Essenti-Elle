@@ -302,7 +302,7 @@ export default function Home() {
               <a href="tiktok.com/@essentielle.formation" target="_blank" rel="noopener noreferrer">TikTok</a>
               <a href="instagram.com/essentielle_formation_tunisie" target="_blank" rel="noopener noreferrer">Instagram</a>
               <a href="facebook.com/share/1CawiPkpfQ" target="_blank" rel="noopener noreferrer">Facebook</a>
-             <a href="mailto:Essentielleformationtunisie@gmail.com">contact@essentielle-bienetre.com</a>
+             <a href="mailto:Essentielleformationtunisie@gmail.com">Essentielleformationtunisie@gmail.com</a>
             </div>
             <div>
               <h5>Informations</h5>
