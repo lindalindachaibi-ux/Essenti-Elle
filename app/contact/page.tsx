@@ -11,12 +11,12 @@ const contactLinks = [
   {
     label: "Instagram",
     value: "@essentielle_formation_bienetre",
-    href: "https://www.instagram.com/essentielle_formation_bienetre/",
+    href: "nstagram.com/essentielle_formation_tunisie",
   },
   {
     label: "Facebook",
     value: "Essenti'Elle Formation & Bien-être",
-    href: "https://www.facebook.com/profile.php?id=61593057701789",
+    href: "facebook.com/share/1CawiPkpfQ",
   },
 ];
 

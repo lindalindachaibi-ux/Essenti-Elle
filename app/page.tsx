@@ -111,42 +111,42 @@ export default function Home() {
               {
                 img: "/jus-vert.jpg",
                 name: "Éducation à l'équilibre alimentaire et à l'hygiène de vie",
-                meta: "3 jours · 590 DT",
+                meta: "1 jour · 590 DT",
                 desc: "Nutrition, équilibre alimentaire et hygiène de vie.",
                 href: "/formations/nutrition",
               },
               {
                 img: "/ostéopathie-image.jpg",
                 name: " Initiation à l'anatomie et à la biomécanique du corps humain",
-                meta: "3 jours · 990 DT",
+                meta: "1 jour · 990 DT",
                 desc: " Anatomie fonctionnelle, biomécanique et techniques corporelles.",
                 href: "/formations/osteopathie",
               },
               {
                 img: "/hijama2.jpg",
                 name: "Hijama",
-                meta: "3 jours · 690 DT",
+                meta: "1 jour · 690 DT",
                 desc: "Un soin ancestral purifiant pour relancer la circulation et rééquilibrer le corps.",
                 href: "/formations/hijama",
               },
               {
                 img: "/Kobido.png",
                 name: "Kobido",
-                meta: "3 jours · 890 DT",
+                meta: "1 jour · 890 DT",
                 desc: "Un massage énergisant pour réveiller la vitalité, la circulation et l'éclat naturel du visage.",
                 href: "/formations/kobido",
               },
               {
                 img: "/massage cellulite.png",
                 name: "Anti-cellulite",
-                meta: "3 jours · 690 DT",
+                meta: "1 jour · 690 DT",
                 desc: "Des gestes ciblés pour tonifier, drainer et améliorer la texture de peau en douceur.",
                 href: "/formations/anti-cellulite",
               },
               {
                 img: "/Natrupathie.png",
                 name: "Naturopathie & Hygiène de Vie",
-                meta: "3 jours · 890 DT",
+                meta: "1 jour · 890 DT",
                 desc: "Un accompagnement personnalisé pour améliorer votre équilibre et votre bien-être au quotidien.",
                 href: "/formations/naturopathie-hygiene-de-vie",
               },
@@ -175,9 +175,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* NOS SOINS */}
+      {/* NOS SOINS 
       <SoinsSection />
-
+        */}
       {/* FORMAT */}
       <section id="format" className="format-section curtain">
         <div className="curtain-fill"></div>
@@ -189,7 +189,7 @@ export default function Home() {
           <div className="format-grid">
            <div className="format-col">
   <div className="icon">⌂</div>
-  <h3>Présentiel · 3 jours</h3>
+  <h3>Présentiel · 1 jour</h3>
   <ul>
     <li>Cours théoriques, démonstrations et mises en situation</li>
     <li>Techniques et protocoles professionnels</li>
@@ -299,10 +299,10 @@ export default function Home() {
             <div>
               <h5>Contact</h5>
               <a href="https://wa.me/21623163109">WhatsApp Tunisie</a>
-              <a href="https://www.tiktok.com/@essentielle.formation.tn" target="_blank" rel="noopener noreferrer">TikTok</a>
-              <a href="https://www.instagram.com/essentielle_formation_bienetre/  " target="_blank" rel="noopener noreferrer">Instagram</a>
-              <a href="https://www.facebook.com/profile.php?id=61593057701789" target="_blank" rel="noopener noreferrer">Facebook</a>
-             <a href="mailto:contact@essentielle-bienetre.com">contact@essentielle-bienetre.com</a>
+              <a href="tiktok.com/@essentielle.formation" target="_blank" rel="noopener noreferrer">TikTok</a>
+              <a href="instagram.com/essentielle_formation_tunisie" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="facebook.com/share/1CawiPkpfQ" target="_blank" rel="noopener noreferrer">Facebook</a>
+             <a href="mailto:Essentielleformationtunisie@gmail.com">contact@essentielle-bienetre.com</a>
             </div>
             <div>
               <h5>Informations</h5>
