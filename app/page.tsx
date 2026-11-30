@@ -298,7 +298,8 @@ export default function Home() {
             </div>
             <div>
               <h5>Contact</h5>
-              <a href="https://wa.me/21623163109">WhatsApp Tunisie</a>
+              <a href="tel:+21636383800">Fixe : 36 383 800</a>
+              <a href="https://wa.me/20146674">WhatsApp Tunisie</a>
               <a href="https://www.tiktok.com/@essentielle.formation.tn" target="_blank" rel="noopener noreferrer">TikTok</a>
               <a href="https://www.instagram.com/essentielle_formation_tunisie" target="_blank" rel="noopener noreferrer">Instagram</a>
               <a href="https://www.facebook.com/profile.php?id=61596536648258" target="_blank" rel="noopener noreferrer">Facebook</a>
