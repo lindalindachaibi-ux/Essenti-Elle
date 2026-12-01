@@ -10,8 +10,8 @@ export default function Home() {
       <header>
         <div className="nav">
           <div className="brand">
-            <span className="brand-name serif">Essenti&apos;Elle</span>
-            <span className="brand-tag script">Formation et Bien-être</span>
+            <span className="brand-name serif"> Essenti&apos;Elle</span>
+            <span className="brand-tag script">Formation Professionnelle Internationale</span>
           </div>
           <nav className="nav-links">
             <a href="/formations">Formations</a>
