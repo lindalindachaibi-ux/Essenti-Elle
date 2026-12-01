@@ -249,31 +249,7 @@ const formationsData: Formation[] = [
       ],
       sessions: []
   },
-  {
-    slug: "aide-a-la-personne-agee",
-    category: "Soins infirmiers et accompagnement formations exclusives ",
-      title: "Sensibilisation à l'accompagnement quotidien de la personne âgée.",
-      label: "Public déstiné :professionnelles de l'accompagnement et personnes souhaitant développer des compétences en soins aux personnes âgées",
-      duration: "3 mois",
-      price:" 790 DT",
-      image: "/Auxiliaire de vie.png",
-      description: "Programme de sensibilisation à l'accompagnement quotidien de la personne âgée, avec une approche pratique sur l'autonomie, le confort, la sécurité et le respect de la dignité.",
-      summary: "Sensibilisation à l'accompagnement quotidien de la personne âgée",
-      goals: [
-          "Comprendre le vieillissement et les besoins de la personne âgée",
-          "Accompagner l'autonomie et la dépendance de manière respectueuse",
-          "Appliquer les gestes d'hygiène, de confort et de sécurité",
-          "Savoir soutenir la mobilité, les transferts et la prévention des chutes",
-          "Assurer un accompagnement alimentaire, communicationnel et sécuritaire",
-          "Respecter l'éthique, la confidentialité et les règles de premiers secours",
-      ],
-      format: [
-          "Cours théoriques et cas pratiques",
-          "Approche pédagogique sur l'accompagnement quotidien",
-          "Certificat de formation : Technique d'aide à la personne âgée",
-      ],
-      sessions: []
-  },
+ 
   {
    slug: "nutrition-&-sport",
 category: "Nutrition générale et professionnelle",
@@ -299,36 +275,39 @@ format: [
 ],
       sessions: []
   },
-  {
-        slug: "environnement-de-soins",
-        category: "Soins infirmiers et accompagnement formations exclusives",
-        title: "Hygiène, prévention et environnement sanitaire : connaissances générales (Environement soins)",
-        label: "Techniques fondamentales d'accompagnement et environnement de soins",
-        duration: "3 mois ",
-        price: "690 DT",
-        image: "/environnement-sanitaire.png",
-        description: "Techniques fondamentales d'accompagnement et environnement de soins.",
-        summary: "Un parcours d'introduction pour comprendre l'environnement de soins, les règles d'hygiène, la prévention des risques et les bases de l'accompagnement.",
-        goals: [
-            "Comprendre les fondamentaux de l'environnement de soins",
-            "Appliquer les règles essentielles d'hygiène et de prévention",
-            "Adopter une posture adaptée dans l'accompagnement",
-            "Identifier les situations nécessitant une orientation vers un professionnel de santé",
-        ],
-        format: [
-            "Cours théoriques et mises en situation",
-            "Techniques fondamentales d'accompagnement",
-            "Certificat de formation",
-        ],
-        sessions: [],
-    },
+   {
+    slug: "aide-a-la-personne-agee",
+    category: "Soins infirmiers et accompagnement formations exclusives",
+      title: "Sensibilisation à l'accompagnement quotidien de la personne âgée.",
+      label: "Public déstiné :professionnelles de l'accompagnement et personnes souhaitant développer des compétences en soins aux personnes âgées",
+      duration: "3 mois",
+      price:" 2900 DT",
+      image: "/Auxiliaire de vie.png",
+      description: "Programme de sensibilisation à l'accompagnement quotidien de la personne âgée, avec une approche pratique sur l'autonomie, le confort, la sécurité et le respect de la dignité.",
+      summary: "Sensibilisation à l'accompagnement quotidien de la personne âgée",
+      goals: [
+          "Comprendre le vieillissement et les besoins de la personne âgée",
+          "Accompagner l'autonomie et la dépendance de manière respectueuse",
+          "Appliquer les gestes d'hygiène, de confort et de sécurité",
+          "Savoir soutenir la mobilité, les transferts et la prévention des chutes",
+          "Assurer un accompagnement alimentaire, communicationnel et sécuritaire",
+          "Respecter l'éthique, la confidentialité et les règles de premiers secours",
+      ],
+      format: [
+          "Cours théoriques et cas pratiques",
+          "Approche pédagogique sur l'accompagnement quotidien",
+          "Certificat de formation : Technique d'aide à la personne âgée",
+      ],
+      sessions: []
+  },
+ 
     {
         slug: "soins-pour-professionnels",
         category: "Soins infirmiers et accompagnement formations exclusives",
         title: "Hygiène, prévention et environnement sanitaire : connaissances générales (Soins pour professionnels)",
         label: "Perfectionnement professionnel aux techniques de soins",
         duration: "3 mois",
-        price: "790 DT",
+        price: "3 500 DT",
         image: "/si.png",
         description: "Perfectionnement professionnel aux techniques de soins.",
         summary: "Un parcours de perfectionnement destiné aux professionnelles qui souhaitent renforcer leurs pratiques, leur organisation et leur sécurité dans l'environnement de soins.",
@@ -342,6 +321,32 @@ format: [
             "Apports théoriques spécialisés",
             "Démonstrations et pratique supervisée",
             "Certificat de perfectionnement professionnel",
+        ],
+        sessions: [],
+    },
+    {
+        slug: "assistante-de-vie-aux-familles-advf",
+        category: "Soins infirmiers et accompagnement formations exclusives",
+        title: "Assistante de vie aux familles (ADVF)",
+        label: "Perfectionnement technique assistante de vie de famille",
+        duration: "À confirmer",
+        price: "2 300 DT",
+        image: "/Assistante de vie familiale polyvalente.png",
+        description:
+            "Formation théorique et pratique avec stage professionnel pour se préparer à l’accompagnement des familles.",
+        summary:
+            "Parcours de formation présentielle en assistance de vie aux familles. La possibilité de contrat de travail en Tunisie et à Paris est soumise à conditions.",
+        goals: [
+            "Développer les compétences nécessaires à l’accompagnement des familles",
+            "Appliquer les bonnes pratiques de sécurité et de respect de la personne",
+            "Mettre en pratique les apprentissages lors d’un stage professionnel",
+        ],
+        format: [
+            "Formation théorique et pratique en présentiel",
+            "Stage professionnel",
+            "Certificat de formation",
+            "Certification à portée internationale sous conditions",
+            "Possibilité de contrat de travail en Tunisie et à Paris sous conditions",
         ],
         sessions: [],
     },
@@ -447,6 +452,7 @@ const audienceBySlug: Record<string, FormationAudience[]> = {
     "nutrition-avancee": ["professionnelles"],
     "environnement-de-soins": ["accessible", "reconversion"],
     "soins-pour-professionnels": ["professionnelles"],
+    "assistante-de-vie-aux-familles-advf": ["professionnelles", "reconversion"],
     massage: ["professionnelles", "reconversion"],
     Herboristerie: ["accessible", "reconversion"],
  "langues-etrangeres":["accessible","professionnelles","reconversion"]

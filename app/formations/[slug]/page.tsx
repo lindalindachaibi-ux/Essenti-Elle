@@ -38,6 +38,12 @@ export default async function FormationDetailPage({
     notFound();
   }
 
+  const isExclusiveFormation =
+    formation.category === "Soins infirmiers et accompagnement formations exclusives";
+  const programRequestHref = isExclusiveFormation
+    ? `/formulaire-formation-exclusive?formation=${formation.slug}`
+    : `/reservation?formation=${formation.slug}`;
+
   return (
     <main className="formation-detail-page">
       <section className="formation-hero">
@@ -53,7 +59,7 @@ export default async function FormationDetailPage({
             </div>
             <div className="formation-actions">
               <Link
-                href={`/reservation?formation=${formation.slug}`}
+                href={programRequestHref}
                 className="btn-primary"
               >
                 Demander le programme

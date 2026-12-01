@@ -1,4 +1,6 @@
 import CinematicEngine from "@/components/CinematicEngine";
+import ExclusiveFormations from "@/components/ExclusiveFormations";
+import Footer from "@/components/Footer";
 import SoinsSection from "@/components/Soinssection";
 export default function Home() {
   return (
@@ -13,7 +15,7 @@ export default function Home() {
           </div>
           <nav className="nav-links">
             <a href="/formations">Formations</a>
-            <a href="#soins">Soins</a>
+           
             <a href="#format">A propos</a>
             <a href="#avis">Avis</a>
           </nav>
@@ -53,7 +55,7 @@ export default function Home() {
 {/* BANDE PLATEFORME EN LIGNE */}
 <section className="online-band">
   <div className="wrap online-band-inner">
-    <p>Toutes nos formations sont en ligne via notre plateforme</p>
+    <p>Retrouvez nos formations en ligne sur notre plateforme</p>
     <a
       href="https://plateforme.essentielle-bienetre.com/"
       target="_blank"
@@ -64,46 +66,11 @@ export default function Home() {
     </a>
   </div>
 </section>
-      {/* FORMATION PHARE */}
+      
       <section id="formations">
+        
         <div className="wrap">
-          <div className="flagship reveal">
-            <div className="flagship-media reveal-img">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="changement  de perspective.jpg"
-                alt="Changement de Perspective"
-              />
-              <div className="flagship-price">550 DT</div>
-            </div>
-            <div>
-              <span className="label">Formation Exclusive</span>
-              <h3>
-                Communication, confiance en soi et gestion du stress</h3>
-              <p className="flagship-sub">
-                Confiance · Équilibre · Développement personnel
-              </p>
-              <ul className="check-list">
-                <li>Connaissance de soi</li>
-                <li>Gestion des émotions</li>
-                <li>Confiance en soi</li>
-                <li>Outils pratiques et guidés</li>
-                <li>Certificat de participation à la formation</li>
-                 
-              </ul>
-              <div className="badges">
-                <div className="badge">Un protocole complet étape par étape</div>
-                <div className="badge">Un certificat reconnu</div>
-                <div className="badge">Possibilité d’hébergement de 5 à 10 personnes</div>
-                <div className="badge">
-                  Un kit de démarrage pour lancer votre activité
-                </div>
-              </div>
-              <a href="/formations/changement-de-perspective" className="btn-primary">
-                Je découvre cette formation
-              </a>
-            </div>
-          </div>
+          <ExclusiveFormations />
 
           {/* 3 formations */}
           <div className="cards-grid">
@@ -115,13 +82,7 @@ export default function Home() {
                 desc: "Nutrition, équilibre alimentaire et hygiène de vie.",
                 href: "/formations/nutrition",
               },
-              {
-                img: "/ostéopathie-image.jpg",
-                name: " Initiation à l'anatomie et à la biomécanique du corps humain",
-                meta: "1 jour · 990 DT",
-                desc: " Anatomie fonctionnelle, biomécanique et techniques corporelles.",
-                href: "/formations/osteopathie",
-              },
+            
               {
                 img: "/hijama2.jpg",
                 name: "Hijama",
@@ -143,13 +104,7 @@ export default function Home() {
                 desc: "Des gestes ciblés pour tonifier, drainer et améliorer la texture de peau en douceur.",
                 href: "/formations/anti-cellulite",
               },
-              {
-                img: "/Natrupathie.png",
-                name: "Naturopathie & Hygiène de Vie",
-                meta: "1 jour · 890 DT",
-                desc: "Un accompagnement personnalisé pour améliorer votre équilibre et votre bien-être au quotidien.",
-                href: "/formations/naturopathie-hygiene-de-vie",
-              },
+              
             ].map((f) => (
               <div className="card reveal" key={f.name}>
                 <div className="card-media reveal-img">
@@ -178,6 +133,7 @@ export default function Home() {
       {/* NOS SOINS 
       <SoinsSection />
         */}
+   
       {/* FORMAT */}
       <section id="format" className="format-section curtain">
         <div className="curtain-fill"></div>
@@ -189,7 +145,7 @@ export default function Home() {
           <div className="format-grid">
            <div className="format-col">
   <div className="icon">⌂</div>
-  <h3>Présentiel · 1 jour</h3>
+  <h3>Présentiel </h3>
   <ul>
     <li>Cours théoriques, démonstrations et mises en situation</li>
     <li>Techniques et protocoles professionnels</li>
@@ -283,41 +239,7 @@ export default function Home() {
     </div>
   </div>
 </section>
-      <footer>
-        <div className="wrap">
-          <div className="footer-grid">
-            <div className="footer-brand">
-              <div className="brand" style={{ marginBottom: "14px" }}>
-                <span className="brand-name serif">Essenti&apos;Elle</span>
-                <span className="brand-tag script">Formation et Bien-être</span>
-              </div>
-              <p style={{ maxWidth: "280px" }}>
-                Centre de formation professionnelle 100% féminin — bien-être et
-                développement personnel.
-              </p>
-            </div>
-            <div>
-              <h5>Contact</h5>
-              <a href="tel:+21636383800">Fixe : 36 383 800</a>
-              <a href="https://wa.me/20146674">WhatsApp Tunisie</a>
-              <a href="https://www.tiktok.com/@essentielle.formation.tn" target="_blank" rel="noopener noreferrer">TikTok</a>
-              <a href="https://www.instagram.com/essentielle_formation_tunisie" target="_blank" rel="noopener noreferrer">Instagram</a>
-              <a href="https://www.facebook.com/profile.php?id=61596536648258" target="_blank" rel="noopener noreferrer">Facebook</a>
-             <a href="mailto:Essentielleformationtunisie@gmail.com">Essentielleformationtunisie@gmail.com</a>
-            </div>
-            <div>
-              <h5>Informations</h5>
-              <a href="/mentions-legales">Mentions légales</a>
-              <a href="/cgv">CGV</a>
-              <a href="/formations">Catalogue des formations</a>
-            </div>
-          </div>
-          <div className="footer-bottom">
-            <span>© 2026 Essenti&apos;Elle. Tous droits réservés.</span>
-            <span>Design maquette — aperçu de travail</span>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </>
   );
 }

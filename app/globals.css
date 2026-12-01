@@ -361,6 +361,32 @@ section{padding:88px 0;}
 .formation-featured-copy > p:not(.formation-featured-label){max-width:580px; margin-bottom:22px; color:var(--sand); font-size:0.84rem; line-height:1.7;}
 .formation-featured-link{display:inline-block; padding:11px 16px; background:var(--gold); color:var(--olive-deep); font-size:0.76rem; font-weight:500;}
 @media (max-width:900px){ .formation-list-hero h1{font-size:clamp(3rem, 10vw, 4.5rem);} }
+.exclusive-section{padding:88px 0; background:var(--sand);}
+.exclusive-section .section-head{max-width:760px; margin:0 auto 36px; text-align:center;}
+.exclusive-section .section-head h2{margin-bottom:14px; color:var(--olive-deep); font-size:clamp(2rem, 4vw, 3.2rem); font-weight:500; line-height:1.05;}
+.exclusive-section .section-head p{color:var(--olive); line-height:1.7;}
+.exclusive-registration-layout{display:grid; grid-template-columns:minmax(0, 0.8fr) minmax(0, 1.2fr); gap:28px; align-items:start; padding-top:48px; padding-bottom:88px;}
+.exclusive-registration-summary,.exclusive-form-panel{padding:32px; border:1px solid color-mix(in srgb, var(--olive-deep) 18%, transparent); background:#fff;}
+.exclusive-registration-summary h2{margin:12px 0 18px; color:var(--olive-deep); font-size:clamp(1.7rem, 3vw, 2.4rem); font-weight:500; line-height:1.1;}
+.exclusive-registration-summary .btn-outline{margin-top:12px;}
+.exclusive-grid{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:22px;}
+.exclusive-card{display:flex; flex-direction:column; padding:26px 24px; border:1px solid color-mix(in srgb, var(--olive-deep) 18%, transparent); background:#fff; box-shadow:0 12px 30px -26px rgba(74,82,51,0.5);}
+.exclusive-card-image{width:calc(100% + 48px); height:210px; margin:-26px -24px 22px; object-fit:cover;}
+.exclusive-card-label{margin-bottom:12px; color:var(--gold); font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase;}
+.exclusive-card h3{margin-bottom:12px; color:var(--olive-deep); font-size:1.55rem; font-weight:500; line-height:1.1;}
+.exclusive-card-price{margin-bottom:4px; color:var(--olive-deep); font-size:1.5rem; font-weight:700;}
+.exclusive-card-duration{margin-bottom:18px; color:var(--olive); font-size:0.9rem;}
+.exclusive-card ul{display:grid; gap:10px; margin:0 0 24px; padding-left:20px; color:var(--olive); font-size:0.88rem; line-height:1.55;}
+.exclusive-card-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:auto; padding-top:14px;}
+.exclusive-card-actions .btn-primary,.exclusive-card-actions .btn-outline{padding:12px 16px; text-align:center;}
+.exclusive-form-heading{margin-bottom:22px;}
+.exclusive-form-heading h2{color:var(--olive-deep); font-size:1.8rem; font-weight:500;}
+.exclusive-form{display:grid; gap:18px;}
+.exclusive-form > .btn-primary{justify-self:start; cursor:pointer; font:inherit; font-size:0.85rem;}
+.exclusive-form > .btn-primary:disabled{cursor:wait; opacity:0.65;}
+.exclusive-form-note{color:var(--olive); font-size:0.78rem; line-height:1.6;}
+@media (max-width:900px){.exclusive-grid{grid-template-columns:repeat(2, minmax(0, 1fr));}.exclusive-registration-layout{grid-template-columns:1fr;}}
+@media (max-width:620px){.exclusive-section{padding:64px 0;}.exclusive-grid{grid-template-columns:1fr;}.exclusive-form-panel,.exclusive-registration-summary{padding:22px 18px;}.exclusive-registration-layout{padding-top:32px; padding-bottom:64px;}.exclusive-form .field-grid{grid-template-columns:1fr;}}
 @media (max-width:760px){ .formation-filters{align-items:flex-start; flex-direction:column; margin-bottom:48px;} .formation-filter-count{margin-top:-2px;} .formation-featured-strip{grid-template-columns:1fr; gap:22px; margin-top:56px; padding:22px;} .formation-featured-image{width:100%;} }
 @media (max-width:620px){ .formation-list-hero{padding-top:64px;} .formation-list-hero h1{font-size:3.35rem;} .formation-category{margin-top:56px;} .formation-category-heading h2{font-size:1.7rem;} .formation-card-body{min-height:0;} .formation-card-footer{align-items:flex-start; flex-direction:column;} .formation-discover-link{text-align:left;} }
 
