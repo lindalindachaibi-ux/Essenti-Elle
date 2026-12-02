@@ -85,7 +85,7 @@ const formationsData: Formation[] = [
  
   {
     slug: "hijama",
-    category: "Massage, Hijama et Herboristerie",
+    category: "Massage, Hijama",
       title: "Hijama",
       label: "Initiation aux bases de la Hijama",
       duration: "1 jour",
@@ -283,7 +283,7 @@ format: [
         sessions: [],
     },
     {slug: "massage",
-            category: "Massage, Hijama et Herboristerie",
+            category: "Massage, Hijama",
       title: "Drainage Lymphatique",
       label: "Initiation · Une zone au choix · Bien-être",
       duration: "1 jour",
@@ -306,33 +306,7 @@ format: [
       ],
       sessions: []
   },
-    {slug: "Herboristerie",
-            category: "Massage, Hijama et Herboristerie",
-      title: "Connaissance des plantes, usages traditionnels et bien-être",
-      label: "Herboristerie · Bien-être",
-      duration: "1 jour",
-      price: "550 DT",
-      image: "/Herboristerie.jpg",
-      description: "Connaissance des plantes, usages traditionnels et bien-être dans le cadre d'une approche de sensibilisation et de prévention.",
-      summary: "Public déstiné : professionnelles du bien-être, personnes souhaitant développer des connaissances en herboristerie et bien-être.",
-      goals: [
-          "Identification des plantes usuelles",
-          "Connaître les parties des plantes et leurs usages",
-          "Comprendre la conservation et le stockage des plantes",
-          "Découvrir les usages traditionnels et culturels",
-          "Préparer des infusions sans but thérapeutique de manière sûre",
-          "Respecter les règles d'hygiène et les précautions générales",
-          "Identifier les plantes à risque et les interactions possibles",
-          "Comprendre les limites professionnelles et l'orientation vers médecin/pharmacien",
-      ],
-      format: [
-          "Approche pratique et pédagogique",
-          "Étude des plantes, usages et précautions",
-          "CERTIFICAT DE FORMATION : Connaissance des plantes, usages traditionnels et bien-être",
-      ],
-      sessions: []
-  },
- 
+    
 {
   slug: "langues-etrangeres",
   category: "Langues étrangères",
