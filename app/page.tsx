@@ -10,8 +10,16 @@ export default function Home() {
       <header>
         <div className="nav">
           <div className="brand">
-            <span className="brand-name serif"> Essenti&apos;Elle</span>
-            <span className="brand-tag script">Formation Professionnelle Internationale</span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              className="brand-logo"
+              src="/logo/logo tunisie formation.jpeg"
+              alt="Essenti Elle Tunisie Formation"
+            />
+            <div className="brand-text">
+              <span className="brand-name serif">Essenti Elle</span>
+              <span className="brand-tag">Formation Internationale et Développement des Compétences</span>
+            </div>
           </div>
           <nav className="nav-links">
             <a href="/formations">Formations</a>
