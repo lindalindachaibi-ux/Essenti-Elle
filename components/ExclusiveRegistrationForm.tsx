@@ -53,7 +53,7 @@ export default function ExclusiveRegistrationForm({
 
     try {
       const response = await fetch(
-        "https://nawres1-n8n.hf.space/webhook/inscription-formations-exclusives",
+        "https://automation123tn-n8n.hf.space/webhook/inscription-formations-exclusives",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -79,7 +79,9 @@ export default function ExclusiveRegistrationForm({
       );
 
       if (!response.ok) {
-        throw new Error("Échec de l'envoi");
+        throw new Error(
+          `Échec de l'envoi (${response.status} ${response.statusText})`,
+        );
       }
 
       setStatus("success");
