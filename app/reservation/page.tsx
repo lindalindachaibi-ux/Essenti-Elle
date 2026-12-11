@@ -56,7 +56,7 @@ function ReservationForm({
 
     try {
       const response = await fetch(
-        "https://nawres1-n8n.hf.space/webhook/Formulaire-Réservation",
+        "https://automation123tn-n8n.hf.space/webhook/Formulaire-Réservation",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
