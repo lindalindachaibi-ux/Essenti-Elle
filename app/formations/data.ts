@@ -183,7 +183,7 @@ const formationsData: Formation[] = [
   },
  
   {
-   slug: "nutrition-&-sport",
+   slug: "sport-et-nutrition",
 category: "Nutrition Détox et sport",
 title: " Nutrition & Sport ",
 label: "Public destiné à restreindre selon le niveau",
@@ -346,6 +346,11 @@ export const formations: Formation[] = formationsData.map((formation) => ({
     format: [...formation.format, ...parcoursFormat],
 }));
 
+export const formationSlugAliases: Record<string, string> = {
+    "nutrition-&-sport": "sport-et-nutrition",
+    "sportet-nutrition": "sport-et-nutrition",
+};
+
 const audienceBySlug: Record<string, FormationAudience[]> = {
     "changement-de-perspective": ["accessible", "reconversion",],
    
@@ -370,5 +375,6 @@ export function getFormationAudiences(formation: Formation) {
 }
 
 export function getFormationBySlug(slug: string) {
-  return formations.find((formation) => formation.slug === slug);
+  const canonicalSlug = formationSlugAliases[slug] ?? slug;
+  return formations.find((formation) => formation.slug === canonicalSlug);
 }

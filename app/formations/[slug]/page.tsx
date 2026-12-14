@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { formations, getFormationBySlug } from "../data";
+import { formations, formationSlugAliases, getFormationBySlug } from "../data";
 
 export function generateStaticParams() {
-  return formations.map((formation) => ({ slug: formation.slug }));
+  return [
+    ...formations.map((formation) => ({ slug: formation.slug })),
+    ...Object.keys(formationSlugAliases).map((slug) => ({ slug })),
+  ];
 }
 
 export function generateMetadata({
