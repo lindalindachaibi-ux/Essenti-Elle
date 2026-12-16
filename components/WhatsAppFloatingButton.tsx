@@ -1,6 +1,7 @@
 "use client";
 
-
+import Image from "next/image";
+import { useState } from "react";
 import { CSSProperties } from "react";
 
 
@@ -21,6 +22,9 @@ const wrapperStyle: CSSProperties = {
   bottom: "50px",
   right: "50px",
   zIndex: 9999,
+  display: "flex",
+  alignItems: "center",
+  gap: "12px",
 };
 
 
@@ -39,10 +43,82 @@ const buttonStyle: CSSProperties = {
   textDecoration: "none",
 };
 
+const qrButtonStyle: CSSProperties = {
+  ...buttonStyle,
+  backgroundColor: "#FFFFFF",
+  color: "#2F6B54",
+  border: "1px solid #E8DED3",
+};
+
+const qrPanelStyle: CSSProperties = {
+  position: "absolute",
+  right: 0,
+  bottom: "74px",
+  width: "270px",
+  padding: "16px",
+  borderRadius: "16px",
+  backgroundColor: "#FFFFFF",
+  boxShadow: "0 8px 28px rgba(0,0,0,0.2)",
+  textAlign: "center",
+};
+
+const closeButtonStyle: CSSProperties = {
+  border: 0,
+  background: "transparent",
+  color: "#594F48",
+  fontSize: "24px",
+  lineHeight: 1,
+  cursor: "pointer",
+};
+
+function QrIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM19 14v2M14 19h2M19 19h2v2" />
+    </svg>
+  );
+}
 
 export default function WhatsAppFloatingButton() {
+  const [isQrOpen, setIsQrOpen] = useState(false);
+
   return (
     <div style={wrapperStyle}>
+      {isQrOpen && (
+        <div id="formation-qr-panel" style={qrPanelStyle} role="dialog" aria-labelledby="formation-qr-title">
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "12px" }}>
+            <strong id="formation-qr-title">Scannez notre QR code</strong>
+            <button
+              type="button"
+              onClick={() => setIsQrOpen(false)}
+              aria-label="Fermer le QR code"
+              style={closeButtonStyle}
+            >
+              ×
+            </button>
+          </div>
+          <p style={{ margin: "0 0 12px", color: "#594F48", fontSize: "14px" }}>
+            Découvrez nos formations
+          </p>
+          <Image
+            src="/qr-code-formation-tunisie.jpeg"
+            alt="QR code pour découvrir les formations Essenti’Elle"
+            width={238}
+            height={238}
+            style={{ display: "block", width: "100%", height: "auto" }}
+          />
+        </div>
+      )}
+      <button
+        type="button"
+        onClick={() => setIsQrOpen((open) => !open)}
+        aria-label={isQrOpen ? "Fermer le QR code des formations" : "Afficher le QR code des formations"}
+        aria-expanded={isQrOpen}
+        aria-controls="formation-qr-panel"
+        style={qrButtonStyle}
+      >
+        <QrIcon />
+      </button>
       <a
         href={`https://wa.me/${PHONE}`}
         target="_blank"

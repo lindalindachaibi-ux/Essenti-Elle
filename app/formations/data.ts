@@ -160,32 +160,7 @@ const formationsData: Formation[] = [
     ],
     sessions: [],
   },
-  {
-    slug: "auto-injection-insuline",
-    category: "Soins infirmiers et accompagnement formations exclusives",
-    title: "Auto-injection d'insuline : formation dédiée aux personnes diabétiques",
-    label: "Public : personnes diabétiques souhaitant apprendre l’auto-injection selon les consignes de leur équipe soignante",
-    duration: "1 jour",
-    price: "350 DT",
-    onlineAvailable: false,
-    image: "/injection-insuline.jpg",
-    description: "Formation en présentiel destinée aux personnes diabétiques souhaitant se familiariser avec l'auto-injection d'insuline prescrite. L'apprentissage théorique et pratique est encadré et suit les consignes personnalisées de l'équipe soignante.",
-    summary: "Une journée d'accompagnement théorique et pratique sur support pédagogique pour mieux comprendre l'auto-injection d'insuline prescrite, les règles d'hygiène et les précautions de sécurité. La formation ne remplace pas le suivi médical et ne modifie pas le traitement prescrit.",
-    goals: [
-      "Comprendre les consignes de traitement prescrites par l'équipe soignante",
-      "Connaître les règles d'hygiène et les précautions liées à l'auto-injection",
-      "Se familiariser avec le matériel utilisé à l'aide d'exercices encadrés sur support pédagogique",
-      "Savoir quand contacter l'équipe soignante en cas de question ou de difficulté",
-    ],
-    format: [
-      "Apports théoriques sur l'insuline prescrite, le matériel et la sécurité",
-      "Démonstration et exercices pratiques encadrés sur support pédagogique",
-      "Évaluation des connaissances théoriques et des compétences pratiques",
-      "Attestation de formation théorique et pratique délivrée après évaluation",
-    ],
-    sessions: [],
-  },
-  {
+    {
     slug: "reflexologie",
         category: "Réflexologie",
       title: "Réflexologie",
