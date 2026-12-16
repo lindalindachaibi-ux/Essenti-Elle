@@ -74,7 +74,7 @@ export default async function FormationDetailPage({
           </div>
 
           <div className="formation-visual">
-            <img src={formation.image} alt={formation.title} />
+            <img src={formation.image} alt={formation.title} loading="eager" />
           </div>
         </div>
       </section>
@@ -101,7 +101,11 @@ export default async function FormationDetailPage({
         <div className="wrap curtain-content">
           <div className="section-head">
             <span className="label">Format de la formation</span>
-            <h2>Une expérience claire, pratique et adaptée à votre rythme</h2>
+            <h2>
+              {formation.onlineAvailable === false
+                ? "Une formation pratique, encadrée et en présentiel"
+                : "Une expérience claire, pratique et adaptée à votre rythme"}
+            </h2>
           </div>
 
           <div className="format-grid">
@@ -116,17 +120,18 @@ export default async function FormationDetailPage({
               </ul>
             </div>
 
-            <div className="format-col">
-              <div className="icon">◷</div>
-              <h3>En ligne</h3>
-              <ul>
-                <li>Formation accessible à votre rythme 24h/24</li>
-                <li>Quiz et évaluations tout au long du parcours</li>
-                
-                <li>Certificat de réussite Essenti’Elle délivré après validation du parcours</li>
-                NB « Démarches d’agrément et d’homologation en cours auprès des organismes compétents. »
-              </ul>
-            </div>
+            {formation.onlineAvailable !== false && (
+              <div className="format-col">
+                <div className="icon">◷</div>
+                <h3>En ligne</h3>
+                <ul>
+                  <li>Formation accessible à votre rythme 24h/24</li>
+                  <li>Quiz et évaluations tout au long du parcours</li>
+                  <li>Certificat de réussite Essenti’Elle délivré après validation du parcours</li>
+                  NB « Démarches d’agrément et d’homologation en cours auprès des organismes compétents. »
+                </ul>
+              </div>
+            )}
           </div>
         </div>
       </section>

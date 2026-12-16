@@ -13,6 +13,7 @@ export type Formation = {
   label: string;
   duration: string;
   price: string;
+  onlineAvailable?: boolean;
   image: string;
   description: string;
   summary: string;
@@ -106,6 +107,83 @@ const formationsData: Formation[] = [
           "Certificat de formation : Initiation aux bases de la Hijama",
       ],
       sessions: []
+  },
+  {
+    slug: "changement-de-pansement",
+    category: "Soins infirmiers et accompagnement formations exclusives",
+    title: "Maîtriser le changement de pansement",
+    label: "Public : professionnelles de santé et personnes en formation aux soins, selon leur cadre d’exercice",
+    duration: "1 jour",
+    price: "350 DT",
+    onlineAvailable: false,
+    image: "/changement-de-pansement.png",
+    description: "Formation d'une journée consacrée aux principes d'hygiène, aux étapes générales du changement de pansement et aux précautions à respecter. Les exercices pratiques sont réalisés sous supervision et dans le respect des protocoles et du champ de compétence de chaque participante.",
+    summary: "Une journée de formation théorique et pratique pour étudier les principes du changement de pansement, les règles d'hygiène et les précautions essentielles, puis s'exercer sous supervision. La formation ne remplace pas une qualification professionnelle ni les protocoles de l'établissement.",
+    goals: [
+      "Connaître les principes d'hygiène et de prévention des infections liés aux soins de plaie",
+      "Identifier le matériel et les précautions à prévoir selon les protocoles applicables",
+      "Comprendre les étapes générales d'un changement de pansement",
+      "S'exercer à la préparation et aux gestes sur support pédagogique, sous supervision",
+      "Reconnaître les situations nécessitant l'avis ou l'intervention d'un professionnel de santé",
+    ],
+    format: [
+      "Apports théoriques sur l'hygiène, le matériel et les précautions",
+      "Démonstration et exercices pratiques supervisés sur support pédagogique",
+      "Évaluation des connaissances théoriques et des compétences pratiques",
+      "Attestation de formation théorique et pratique délivrée après évaluation",
+    ],
+    sessions: [],
+  },
+  {
+    slug: "techniques-injection",
+    category: "Soins infirmiers et accompagnement formations exclusives",
+    title: "Formation aux techniques d'injection",
+    label: "Public : professionnelles de santé et personnes en formation aux soins, selon leur cadre d’exercice",
+    duration: "1 jour",
+    price: "350 DT",
+    onlineAvailable: false,
+    image: "/injection.png",
+    description: "Formation en présentiel consacrée aux règles d'hygiène et d'asepsie, à la préparation du matériel et aux précautions de sécurité. Les thèmes incluent les injections vaccinales et d'anticoagulants, dans le respect des prescriptions, des protocoles et du champ de compétence des participantes.",
+    summary: "Une journée d'apports théoriques et de pratique supervisée sur support pédagogique autour des injections vaccinales et d'anticoagulants. La formation ne remplace ni une qualification professionnelle ni les protocoles applicables.",
+    goals: [
+      "Connaître les règles d'hygiène et d'asepsie ainsi que les précautions de sécurité",
+      "Identifier le matériel nécessaire et les vérifications préalables selon les protocoles applicables",
+      "Étudier les principes de sécurité propres aux injections vaccinales et d'anticoagulants",
+      "S'exercer sous supervision sur du matériel pédagogique",
+      "Reconnaître les situations nécessitant l'avis ou l'intervention d'un professionnel de santé",
+    ],
+    format: [
+      "Apports théoriques sur l'hygiène, l'asepsie et la préparation du matériel",
+      "Démonstration et exercices pratiques supervisés sur support pédagogique",
+      "Évaluation des connaissances théoriques et des compétences pratiques",
+      "Attestation de formation théorique et pratique délivrée après évaluation",
+    ],
+    sessions: [],
+  },
+  {
+    slug: "auto-injection-insuline",
+    category: "Soins infirmiers et accompagnement formations exclusives",
+    title: "Auto-injection d'insuline : formation dédiée aux personnes diabétiques",
+    label: "Public : personnes diabétiques souhaitant apprendre l’auto-injection selon les consignes de leur équipe soignante",
+    duration: "1 jour",
+    price: "350 DT",
+    onlineAvailable: false,
+    image: "/injection-insuline.jpg",
+    description: "Formation en présentiel destinée aux personnes diabétiques souhaitant se familiariser avec l'auto-injection d'insuline prescrite. L'apprentissage théorique et pratique est encadré et suit les consignes personnalisées de l'équipe soignante.",
+    summary: "Une journée d'accompagnement théorique et pratique sur support pédagogique pour mieux comprendre l'auto-injection d'insuline prescrite, les règles d'hygiène et les précautions de sécurité. La formation ne remplace pas le suivi médical et ne modifie pas le traitement prescrit.",
+    goals: [
+      "Comprendre les consignes de traitement prescrites par l'équipe soignante",
+      "Connaître les règles d'hygiène et les précautions liées à l'auto-injection",
+      "Se familiariser avec le matériel utilisé à l'aide d'exercices encadrés sur support pédagogique",
+      "Savoir quand contacter l'équipe soignante en cas de question ou de difficulté",
+    ],
+    format: [
+      "Apports théoriques sur l'insuline prescrite, le matériel et la sécurité",
+      "Démonstration et exercices pratiques encadrés sur support pédagogique",
+      "Évaluation des connaissances théoriques et des compétences pratiques",
+      "Attestation de formation théorique et pratique délivrée après évaluation",
+    ],
+    sessions: [],
   },
   {
     slug: "reflexologie",
@@ -343,7 +421,9 @@ format: [
 
 export const formations: Formation[] = formationsData.map((formation) => ({
     ...formation,
-    format: [...formation.format, ...parcoursFormat],
+    format: formation.onlineAvailable === false
+      ? [...formation.format]
+      : [...formation.format, ...parcoursFormat],
 }));
 
 export const formationSlugAliases: Record<string, string> = {
@@ -357,6 +437,9 @@ const audienceBySlug: Record<string, FormationAudience[]> = {
     nutrition: ["accessible", "reconversion"],
   
     hijama: ["professionnelles", "reconversion"],
+    "changement-de-pansement": ["professionnelles"],
+    "techniques-injection": ["professionnelles"],
+    "auto-injection-insuline": ["accessible"],
     reflexologie: ["professionnelles", "reconversion"],
     kobido: ["professionnelles", "reconversion"],
     "anti-cellulite": ["professionnelles", "reconversion"],
