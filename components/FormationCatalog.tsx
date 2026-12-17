@@ -25,7 +25,7 @@ export default function FormationCatalog() {
       formations: shortTermFormations,
     },
     {
-      title: "Long terme",
+      title: "Formations 3 mois",
       description: "Parcours de 3 mois et formations à durée spécifique",
       formations: longTermFormations,
     },
