@@ -31,7 +31,7 @@ export const exclusiveFormations: ExclusiveFormation[] = [
         end: "2027-01-03",
       },
     ],
-    image: "/auxiliaire-vie-exclusive.png",
+    image: "/Auxiliaire-de-vie.png",
     imageAlt: "Auxiliaire de vie accompagnant une personne âgée",
   },
   {
@@ -49,7 +49,7 @@ export const exclusiveFormations: ExclusiveFormation[] = [
         end: "2027-01-03",
       },
     ],
-    image: "/soins infirmiers.jpeg",
+    image: "/Soins-infirmiers.png",
     imageAlt: "Formation en soins infirmiers",
   },
   {
@@ -67,7 +67,7 @@ export const exclusiveFormations: ExclusiveFormation[] = [
         end: "2027-01-03",
       },
     ],
-    image: "/Assistante de vie familiale polyvalente.png",
+    image: "/ADVF.png",
     imageAlt: "Assistante de vie aux familles",
   },
 ];

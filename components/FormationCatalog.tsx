@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import { formations, getFormationAudiences, type FormationAudience } from "@/app/formations/data";
-import CategorySection from "@/components/CategorySection";
 import FeaturedStrip from "@/components/FeaturedStrip";
+import FormationCard from "@/components/FormationCard";
 import FilterBar from "@/components/FilterBar";
 
 export default function FormationCatalog() {
@@ -12,13 +12,24 @@ export default function FormationCatalog() {
     (formation) =>
       activeFilter === "all" || getFormationAudiences(formation).includes(activeFilter),
   );
-  const groupedFormations = visibleFormations.reduce<Record<string, typeof formations>>(
-    (groups, formation) => {
-      (groups[formation.category] ??= []).push(formation);
-      return groups;
-    },
-    {},
+  const shortTermFormations = visibleFormations.filter(
+    (formation) => formation.duration.trim() === "1 jour",
   );
+  const longTermFormations = visibleFormations.filter(
+    (formation) => formation.duration.trim() !== "1 jour",
+  );
+  const termGroups = [
+    {
+      title: "Formations express",
+      description: "1 journée en présentiel à Djerba Midoun · thème au choix selon la formation",
+      formations: shortTermFormations,
+    },
+    {
+      title: "Long terme",
+      description: "Parcours de 3 mois et formations à durée spécifique",
+      formations: longTermFormations,
+    },
+  ];
   const featuredFormation = formations.find(
     (formation) => formation.slug === "changement-de-perspective",
   );
@@ -32,15 +43,29 @@ export default function FormationCatalog() {
       />
 
       {visibleFormations.length > 0 ? (
-        <div className="formation-category-list">
-          {Object.entries(groupedFormations).map(([category, categoryFormations], index) => (
-            <div key={category}>
-              <CategorySection title={category} formations={categoryFormations} />
-              {index === 2 && featuredFormation ? (
-                <FeaturedStrip formation={featuredFormation} />
-              ) : null}
-            </div>
-          ))}
+        <div className="formation-term-list">
+          {termGroups.map((term) => {
+            if (term.formations.length === 0) {
+              return null;
+            }
+
+            return (
+              <section className="formation-term" key={term.title}>
+                <header className="formation-term-heading">
+                  <h2>{term.title}</h2>
+                  <p>{term.description}</p>
+                </header>
+                <div className="formations-grid">
+                  {term.formations.map((formation) => (
+                    <FormationCard formation={formation} key={formation.slug} />
+                  ))}
+                </div>
+                {term.title === "Formations express" && featuredFormation ? (
+                  <FeaturedStrip formation={featuredFormation} />
+                ) : null}
+              </section>
+            );
+          })}
         </div>
       ) : (
         <p className="formation-empty">Aucune formation ne correspond à ce public.</p>

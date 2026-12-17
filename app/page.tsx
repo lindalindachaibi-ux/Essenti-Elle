@@ -39,7 +39,7 @@ export default function Home() {
         <div className="wrap hero-layout">
           <div className="hero-inner">
             <span className="home-presential-badge">
-              Nos formations présentielles
+              Nos formations en présentiel
             </span>
             <span className="label eyebrow">
               CENTRE DE FORMATION · Bien-être & Accompagnement
@@ -87,9 +87,9 @@ export default function Home() {
           <div className="cards-grid">
             {[
               {
-                img: "/jus-vert.jpg",
+                img: "/Affiche-Nutrition-_-Détox-Bien-Être.webp",
                 name: "Éducation à l'équilibre alimentaire et à l'hygiène de vie",
-                meta: "1 jour · 590 DT",
+                meta: "1 jour · 350 DT",
                 desc: "Nutrition, équilibre alimentaire et hygiène de vie.",
                 href: "/formations/nutrition",
               },
@@ -97,24 +97,18 @@ export default function Home() {
               {
                 img: "/hijama2.jpg",
                 name: "Hijama",
-                meta: "1 jour · 690 DT",
+                meta: "1 jour · 350 DT",
                 desc: "Un soin ancestral purifiant pour relancer la circulation et rééquilibrer le corps.",
                 href: "/formations/hijama",
               },
               {
-                img: "/Kobido.png",
+                img: "/Formations-Kobido-_-Soins-du-Visage.webp",
                 name: "Kobido",
-                meta: "1 jour · 890 DT",
+                meta: "1 jour · 350 DT",
                 desc: "Un massage énergisant pour réveiller la vitalité, la circulation et l'éclat naturel du visage.",
                 href: "/formations/kobido",
               },
-              {
-                img: "/massage cellulite.png",
-                name: "Anti-cellulite",
-                meta: "1 jour · 690 DT",
-                desc: "Des gestes ciblés pour tonifier, drainer et améliorer la texture de peau en douceur.",
-                href: "/formations/anti-cellulite",
-              },
+             
               
             ].map((f) => (
               <div className="card reveal" key={f.name}>
@@ -133,7 +127,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <div className="center-cta reveal">
+          <div className="center-cta">
             <a href="/formations/" className="btn-outline">
               Voir le catalogue complet
             </a>

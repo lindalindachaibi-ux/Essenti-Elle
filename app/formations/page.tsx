@@ -13,7 +13,7 @@ export default function FormationsPage() {
             Retour à l’accueil
           </Link>
           <span className="formation-list-kicker">
-            Nos formations <span style={{ fontSize: "1.5em", marginLeft: "0.25em" }}>Présentielles</span>
+            Nos formations <span style={{ fontSize: "1.5em", marginLeft: "0.25em" }}>en présentiel</span>
           </span>
           <h1>Le savoir-faire au cœur du bien-être</h1>
           <p>
