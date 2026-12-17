@@ -20,7 +20,7 @@ export const exclusiveFormations: ExclusiveFormation[] = [
   {
     slug: "aide-a-la-personne-agee",
     name: "Perfectionnement Auxiliaire de vie",
-    price: "3500 DT",
+    price: "2700 DT",
     duration: "3 mois",
     opportunities: "Accompagnement vers l’emploi sous conditions.",
     sessions: [
@@ -55,7 +55,7 @@ export const exclusiveFormations: ExclusiveFormation[] = [
   {
     slug: "assistante-de-vie-aux-familles-advf",
     name: "Assistante de vie aux familles (ADVF)",
-    price: "3500 DT",
+    price: "2300 DT",
     duration: "À confirmer",
     opportunities:
       "Possibilité de contrat de travail en Tunisie et à Paris sous conditions.",
