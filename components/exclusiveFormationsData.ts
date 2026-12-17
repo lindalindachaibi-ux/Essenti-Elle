@@ -55,7 +55,7 @@ export const exclusiveFormations: ExclusiveFormation[] = [
   {
     slug: "assistante-de-vie-aux-familles-advf",
     name: "Assistante de vie aux familles (ADVF)",
-    price: "2300 DT",
+    price: "2700 DT",
     duration: "À confirmer",
     opportunities:
       "Possibilité de contrat de travail en Tunisie et à Paris sous conditions.",
