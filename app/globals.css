@@ -138,6 +138,27 @@ header{
   gap:32px;
 }
 .hero-inner{position:relative; z-index:1; max-width:720px;}
+.home-presential-badge{
+  display:inline-block;
+  margin-bottom:12px;
+  padding:10px 16px;
+  border:1px solid var(--gold);
+  border-radius:999px;
+  background:var(--olive-deep);
+  color:var(--cream);
+  font-size:clamp(1rem, 1.6vw, 1.25rem);
+  font-weight:700;
+  letter-spacing:0.04em;
+  box-shadow:0 4px 14px rgba(74,82,51,0.2);
+  animation:home-presential-pulse 2.6s ease-in-out infinite;
+}
+@keyframes home-presential-pulse{
+  0%, 100%{transform:scale(1); box-shadow:0 4px 14px rgba(74,82,51,0.2);}
+  50%{transform:scale(1.035); box-shadow:0 6px 20px rgba(184,145,47,0.42);}
+}
+@media (prefers-reduced-motion: reduce){
+  .home-presential-badge{animation:none;}
+}
 .hero-visual{
   display:flex;
   justify-content:center;
@@ -327,6 +348,8 @@ section{padding:88px 0;}
 /* ---------- pages formations ---------- */
 .formations-shell{background:var(--cream);}
 .formation-list-hero{padding:92px 0 54px;}
+.formation-home-link{display:inline-flex; align-items:center; gap:8px; margin-bottom:22px; color:var(--olive-deep); font-size:0.85rem; text-decoration:none;}
+.formation-home-link:hover{text-decoration:underline;}
 .formation-list-kicker{display:block; margin-bottom:8px; color:var(--gold); font-family:'Tangerine', cursive; font-size:2.2rem; line-height:1;}
 .formation-list-hero h1{max-width:13ch; font-size:clamp(3.2rem, 7vw, 5.8rem); line-height:0.92; font-weight:500; margin-bottom:24px;}
 .formation-list-hero p{max-width:560px; color:var(--olive-deep); font-size:0.98rem; font-weight:400;}

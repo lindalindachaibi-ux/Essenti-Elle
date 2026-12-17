@@ -38,8 +38,11 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-layout">
           <div className="hero-inner">
+            <span className="home-presential-badge">
+              Nos formations présentielles
+            </span>
             <span className="label eyebrow">
-              CENTRE DE FORMATION   Bien-être & Accompagnement
+              CENTRE DE FORMATION · Bien-être & Accompagnement
             </span>
             <h1>
               Une approche globale{" "}
