@@ -367,7 +367,7 @@ format: [
         title: "Assistante de vie aux familles (ADVF)",
         label: "Perfectionnement technique assistante de vie de famille",
         duration: "À confirmer",
-        price: "2 300 DT",
+        price: "2 700 DT",
         image: "/ADVF.png",
         description:
             "Formation théorique et pratique avec stage professionnel pour se préparer à l’accompagnement des familles.",
