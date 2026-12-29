@@ -48,6 +48,9 @@ export default function Footer() {
             <h5>Informations</h5>
             <a href="/mentions-legales">Mentions légales</a>
             <a href="/cgv">CGV</a>
+            <Link href="/politique-de-confidentialite">
+              Politique de confidentialité
+            </Link>
             <Link href="/formations">Catalogue des formations</Link>
           </div>
         </div>
